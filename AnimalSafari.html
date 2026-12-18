@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Animal Safari</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <style>
+        body { position: relative;}
+        .safari-slide { height: 200px; text-align:center; padding-top: 75px; font-size: 1.8rem; color: antiquewhite; }
+        .slide-forest { background: green;}
+        .slide-ocean { background: blue;}
+        .slide-desert { background: orange;}
+        .section { padding: 70px 20px; min-height: 300px; }
+        #forest { background: chartreuse;}
+        #ocean { background: rgb(41, 105, 255); }
+        #desert { background: orangered;}
+    </style>
+</head>
+<body data-spy="scroll" data-target="#safariNav" data-offset="60">
+
+    <div id="safariCarousel" class="carousel slide" data-ride="carousel">
+    <ol class="carousel-indicators">
+      <li data-target="#safariCarousel" data-slide-to="0" class="active"></li>
+      <li data-target="#safariCarousel" data-slide-to="1"></li>
+      <li data-target="#safariCarousel" data-slide-to="2"></li>
+    </ol>
+    <div class="carousel-inner">
+    <div class="carousel-item active safari-slide slide-forest">
+    Forest Safari
+    </div>
+    <div class="carousel-item safari-slide slide-ocean">
+    Ocean Safari
+  </div>
+  <div class="carousel-item safari-slide slide-desert">
+    Desert Safari
+  </div>
+</div>
